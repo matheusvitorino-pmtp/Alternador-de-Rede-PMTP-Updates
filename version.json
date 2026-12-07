@@ -1,6 +1,6 @@
 {
     "Version":  "1.1.1",
-    "Url":  "https://raw.githubusercontent.com/matheusvitorino-pmtp/Alternador-de-Rede-PMTP-Updates/main/AlternadorRedePMTP-1.1.1.msi?v=49bbe9cacf6263bf66e43c7e9507d6f7275c1cb64a34b7a96b101c435c2ca6f6",
-    "Sha256":  "49bbe9cacf6263bf66e43c7e9507d6f7275c1cb64a34b7a96b101c435c2ca6f6",
+    "Url":  "https://raw.githubusercontent.com/matheusvitorino-pmtp/Alternador-de-Rede-PMTP-Updates/main/AlternadorRedePMTP-1.1.1.msi?v=43372fa956c9f438e5b25f385bbd3544a98501abb9708b31359b70774950278e",
+    "Sha256":  "43372fa956c9f438e5b25f385bbd3544a98501abb9708b31359b70774950278e",
     "Notes":  "Atualizacoes via feed publico, melhorias de seguranca e dados de exemplo ficticios."
 }
